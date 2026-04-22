@@ -61,30 +61,13 @@ For best results, use a local server:
 - Install "Live Server" extension
 - Right click `index.html`
 - Click **Open with Live Server**
-
+- you can use one compiler to play
 ---
-
-## 📦 Upload to CrazyGames
-
-To upload:
-
-1. Keep only `index.html` in your folder
-2. Zip it:
-   - Right click → Send to → Compressed (zip)
-3. Upload the `.zip` file in CrazyGames Developer Dashboard
-
----
-
-## 📌 Notes
-
-- CrazyGames cloud save works only when the game is running on CrazyGames.
-- LocalStorage works everywhere as a backup.
-
 ---
 
 ## 👤 Author
 
-Created by **(Your Name Here)**  
+Created by **(Zeeshan AKA Haddi_GamerZ)**  
 Feel free to fork and improve!
 
 ---
